@@ -1,11 +1,11 @@
 # Churn_prediction_Python_Project
 
 Customer Churn Prediction Project
-Project Overview
+Project Overview :
 
 This project aims to predict customer churn using historical customer data. By identifying customers likely to leave, businesses can implement targeted retention strategies, optimize marketing efforts, and improve overall customer lifetime value.
 
-Problem Statement
+Problem Statement :
 
 Customer churn negatively impacts revenue and growth. The objective of this project is to:
 
@@ -15,7 +15,7 @@ Build predictive models to classify customers as likely to churn or stay.
 
 Provide actionable insights and recommendations to reduce churn.
 
-Dataset
+Dataset :
 
 Source: [Insert dataset source, e.g., Kaggle, company-provided dataset]
 
@@ -61,7 +61,7 @@ Developed interactive dashboards in Power BI to monitor churn trends.
 
 Highlighted actionable insights for business stakeholders.
 
-Results & Insights
+Results & Insights :
 
 Top predictors of churn: contract type, monthly charges, tenure, service calls.
 
@@ -73,7 +73,7 @@ Offer discounts or loyalty programs for at-risk customers.
 
 Provide targeted customer support for high-risk segments.
 
-Tools & Technologies
+Tools & Technologies :
 
 Data Analysis & Visualization: Python (Pandas, NumPy, Matplotlib, Seaborn)
 
@@ -83,7 +83,7 @@ Dashboard & Reporting: Power BI, Tableau
 
 Data Storage & Manipulation: SQL, Excel
 
-Project Deliverables
+Project Deliverables:
 
 Cleaned and preprocessed dataset
 
@@ -93,7 +93,7 @@ Power BI interactive churn dashboard
 
 Summary report with insights and business recommendations
 
-Future Improvements
+Future Improvements :
 
 Integrate real-time customer data for predictive churn monitoring.
 
